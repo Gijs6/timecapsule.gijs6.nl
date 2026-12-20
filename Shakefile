@@ -22,40 +22,31 @@ screenshot() {
   node scripts/screenshot.js "$@"
 }
 
-# Example: bake archive https://gijs6.nl v4
+VERSION=v4
+
 archive() {
-  local url=$1
-  local version=$2
+  local new=0
+  [[ -d "site/versions/$VERSION" ]] || new=1
 
-  if [[ -z "$url" || -z "$version" ]]; then
-    echo "Usage: bake archive <url> <version>"
-    return 1
+  echo "==> Scraping gijs6.nl into $VERSION..."
+  rm -rf downloaded-site/gijs6.nl "site/versions/$VERSION"
+  python scripts/scrape.py https://gijs6.nl --delay 0.1 || return 1
+  mkdir -p site/versions
+  mv downloaded-site/gijs6.nl "site/versions/$VERSION"
+  python scripts/fix_paths.py "$VERSION" || return 1
+  node scripts/screenshot.js https://gijs6.nl "site/$VERSION.png" || return 1
+  SRC="site/versions/$VERSION/**" format
+
+  if [[ $new == 1 ]]; then
+    echo "==> New version: add $VERSION to site/index.html, then commit and run shake publish"
+    return 0
   fi
 
-  local domain
-  domain=$(python3 -c "from urllib.parse import urlparse; print(urlparse('$url').netloc)")
-
-  if [[ -z "$domain" ]]; then
-    echo "Could not determine domain from '$url'"
-    return 1
+  git add "site/versions/$VERSION" "site/$VERSION.png"
+  if git diff --cached --quiet; then
+    echo "==> Nothing changed in $VERSION"
+    return 0
   fi
-
-  # Both dirs are wiped first, otherwise files from an earlier scrape linger
-  # when the site drops or renames a page.
-  echo "==> Scraping $url..."
-  rm -rf "downloaded-site/$domain"
-  python scripts/scrape.py "$url" --delay 0.1
-
-  echo "==> Copying to site/versions/$version/..."
-  rm -rf "site/versions/$version"
-  mkdir -p "site/versions/$version"
-  cp -r "downloaded-site/$domain/." "site/versions/$version/"
-
-  echo "==> Fixing paths for $version..."
-  python scripts/fix_paths.py "$version"
-
-  echo "==> Taking screenshot..."
-  node scripts/screenshot.js "$url" "site/$version.png"
-
-  echo "==> Done! Don't forget to add the new version to site/index.html"
+  git commit -m "Update $VERSION"
+  publish
 }

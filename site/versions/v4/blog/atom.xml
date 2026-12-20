@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
   <id>https://gijs6.nl</id>
   <title>Gijs6 - blog</title>
-  <updated>2026-12-04T15:50:23.646701+00:00</updated>
+  <updated>2026-12-20T20:24:31.169697+00:00</updated>
   <author>
     <name>Gijs ten Berg</name>
     <email>me@gijs6.nl</email>
@@ -676,5 +676,53 @@ The present&lt;/p&gt;</content>
 &lt;!-- Oke en nog 2 dingen, mensen die 'sterfbelasting' zeggen kunnen moeilijk hard de tering krijgen en mensen die 'daar is al een keer belasting over betaald' zeggen moeten verplicht nog even 3havo economie volgen want dat is gewoon niet hoe belasting werkt --&gt;</content>
     <link href="https://gijs6.nl/blog/inheritance" />
     <published>2026-08-06T20:37:34+02:00</published>
+  </entry>
+  <entry>
+    <id>https://gijs6.nl/blog/banknote-redesign-winner</id>
+    <title>They finally picked the new euro banknote design</title>
+    <updated>2026-12-14T17:58:37+01:00</updated>
+    <content>&lt;p&gt;The European Central Bank has finally picked the design for the next generation of euro banknotes!&lt;/p&gt;
+&lt;p&gt;And the winning design is... {insert dramatic drumroll}... &lt;strong&gt;design H!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;After all the discussions, proposals, and design concepts, we finally have a winner. And I these look absolutely fantastic!&lt;/p&gt;
+&lt;p&gt;If you've read &lt;a href="/blog/banknote-redesign"&gt;my previous post about the ten designs&lt;/a&gt;, you'll know that design H was one of my two favourites, so I'm obviously VERY happy with this result.&lt;/p&gt;
+&lt;p&gt;Here's what the new banknotes will look like:&lt;/p&gt;
+&lt;div class="banknotes"&gt;
+    &lt;figure class="banknotes__figure"&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/5-front.jpg" alt="Design H 5 euro note, front"&gt;&lt;/a&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/5-back.jpg" alt="Design H 5 euro note, back"&gt;&lt;/a&gt;
+    &lt;/figure&gt;
+
+    &lt;figure class="banknotes__figure"&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/10-front.jpg" alt="Design H 10 euro note, front"&gt;&lt;/a&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/10-back.jpg" alt="Design H 10 euro note, back"&gt;&lt;/a&gt;
+    &lt;/figure&gt;
+
+    &lt;figure class="banknotes__figure"&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/20-front.jpg" alt="Design H 20 euro note, front"&gt;&lt;/a&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/20-back.jpg" alt="Design H 20 euro note, back"&gt;&lt;/a&gt;
+    &lt;/figure&gt;
+
+    &lt;figure class="banknotes__figure"&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/50-front.jpg" alt="Design H 50 euro note, front"&gt;&lt;/a&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/50-back.jpg" alt="Design H 50 euro note, back"&gt;&lt;/a&gt;
+    &lt;/figure&gt;
+
+    &lt;figure class="banknotes__figure"&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/100-front.jpg" alt="Design H 100 euro note, front"&gt;&lt;/a&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/100-back.jpg" alt="Design H 100 euro note, back"&gt;&lt;/a&gt;
+    &lt;/figure&gt;
+
+    &lt;figure class="banknotes__figure"&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/200-front.jpg" alt="Design H 200 euro note, front"&gt;&lt;/a&gt;
+        &lt;a href="https://cdn.gijs6.nl/blog/banknote-redesign/design-h/"&gt;&lt;img class="banknotes__image banknotes__image--horizontal" src="https://cdn.gijs6.nl/blog/banknote-redesign/thumbs/design-h/200-back.jpg" alt="Design H 200 euro note, back"&gt;&lt;/a&gt;
+    &lt;/figure&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;And now we wait&lt;/h2&gt;
+&lt;p&gt;And wait. And wait some more.&lt;/p&gt;
+&lt;p&gt;Unfortunately, we're not going to see these beauties in our wallets anytime soon. The first new banknotes are expected to enter circulation gradually in the early 2030s. Love European bureaucracy.&lt;/p&gt;
+&lt;p&gt;I'll try not to spend all my current euros before the new ones arrive. No promises.&lt;/p&gt;</content>
+    <link href="https://gijs6.nl/blog/banknote-redesign-winner" />
+    <published>2026-12-14T17:58:37+01:00</published>
   </entry>
 </feed>
